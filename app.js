@@ -2,9 +2,9 @@
 
 // Product photos, shopping URLs, and personal experiences retained from J's existing site.
 const products = [
-{"id":"noco-genius1","category":"wheels","need":"essentials","name":"NOCO GENIUS1 Battery Charger & Maintainer","kicker":"KEEP YOUR BATTERY READY","tag":"Personally owned by J","image":"https://m.media-amazon.com/images/I/81xccMDEjkL._AC_SL1500_.jpg","info":"A 1-amp smart battery charger and maintainer for compatible 6V and 12V batteries. Check NOCO’s manual for the correct battery chemistry, charging mode, and battery-size limits.","teaser":"I own one, and it keeps my batteries charged all year round.","use":"I use my NOCO GENIUS1 to keep my batteries charged throughout the year.","pros":["It keeps my batteries charged all year round.","I own one and have had a good experience with it."],"know":"This is a plug-in charger and maintainer, not a jump starter. Its 1-amp output is intended for slower charging and maintenance. Follow NOCO’s instructions and select the correct mode for your battery.","take":"It’s really good in my experience. I’m sharing how it works for me, not a guarantee for every battery.","url":"https://link.amazon/B0hXLgIC1"},
-{"id":"vitamin-b12","category":"wellness","need":"routine","name":"365 Vitamin B12","kicker":"PART OF MY MORNING ROUTINE","tag":"J’s morning routine","image":"vitamin-b12.jpg","info":"365 by Whole Foods Market. Vitamin B12 500 mcg lozenges, natural cherry flavor, vegan, 100 count. Check the full label for ingredients and directions.","teaser":"I usually take these in the morning with my first round of supplements. They work fine for me.","use":"I use these in the mornings, usually with my first dose of supplements.","pros":["They fit into my morning routine."],"know":"The bottle says 500 mcg, which is 0.5 mg. This is the product strength, not a recommended dose for everyone. Follow the label and ask a clinician about your needs.","take":"It works fine for me. My experience is personal and may differ from yours.","url":"https://amzn.to/3W7VuoO","reviewPage":"vitamin-b12-review.html"},
-{"id":"lions-mane","category":"wellness","need":"routine","name":"Horbäach Lion’s Mane","kicker":"PART OF MY WELLNESS ROUTINE","tag":"About 3 years of use","image":"lions-mane.jpg","info":"Lion’s mane mushroom extract supplement. 80 softgels; labeled non-GMO and gluten free. The front says 3000 mg equivalent; check Supplement Facts for the actual serving and extract amount.","teaser":"I’ve used this for about three years. I felt I noticed changes over time, while also taking other supplements.","use":"I’ve used lion’s mane for about three years. During that time, I felt my memory improved a little, noticed I wasn’t getting colds as easily, and felt my allergy symptoms improved. I was also taking other supplements, so I can’t say which changes came from lion’s mane.","pros":["These personal observations are why I keep taking it.","I think the price is good; current prices vary."],"know":"These observations do not establish that lion’s mane prevents colds, treats allergies, diabetes, or improves memory. Other supplements and factors may have contributed. Possible side effects include stomach discomfort, nausea and rash; consult a clinician about medicines and suitability.","take":"These are my own observations, and they’re why I keep taking it. Individual experiences vary.","url":"https://amzn.to/4zwATsW","reviewPage":"lions-mane-review.html"},
+{"id":"noco-genius1","category":"wheels","need":"essentials","name":"NOCO GENIUS1 Battery Charger & Maintainer","kicker":"KEEP YOUR BATTERY READY","tag":"Personally owned by J","image":"https://m.media-amazon.com/images/I/81xccMDEjkL._AC_SL1500_.jpg","info":"A 1-amp smart battery charger and maintainer for compatible 6V and 12V batteries. Check NOCO’s manual for the correct battery chemistry, charging mode, and battery-size limits.","teaser":"I own one, and it keeps my batteries charged all year round.","use":"I use my NOCO GENIUS1 to keep my batteries charged throughout the year.","pros":["It keeps my batteries charged all year round.","I own one and have had a good experience with it."],"know":"This is a plug-in charger and maintainer, not a jump starter. Its 1-amp output is intended for slower charging and maintenance. Follow NOCO’s instructions and select the correct mode for your battery.","take":"It’s really good in my experience. I’m sharing how it works for me, not a guarantee for every battery.","url":"https://a.co/d/0bGLLJci"},
+{"id":"vitamin-b12","category":"wellness","need":"routine","name":"365 Vitamin B12","kicker":"PART OF MY MORNING ROUTINE","tag":"J’s morning routine","image":"vitamin-b12.jpg","info":"365 by Whole Foods Market. Vitamin B12 500 mcg lozenges, natural cherry flavor, vegan, 100 count. Check the full label for ingredients and directions.","teaser":"I usually take these in the morning with my first round of supplements. They work fine for me.","use":"I use these in the mornings, usually with my first dose of supplements.","pros":["They fit into my morning routine."],"know":"The bottle says 500 mcg, which is 0.5 mg. This is the product strength, not a recommended dose for everyone. Follow the label and ask a clinician about your needs.","take":"It works fine for me. My experience is personal and may differ from yours.","url":"https://a.co/d/0bGLLJci","reviewPage":"vitamin-b12-review.html"},
+{"id":"lions-mane","category":"wellness","need":"routine","name":"Horbäach Lion’s Mane","kicker":"PART OF MY WELLNESS ROUTINE","tag":"About 3 years of use","image":"lions-mane.jpg","info":"Lion’s mane mushroom extract supplement. 80 softgels; labeled non-GMO and gluten free. The front says 3000 mg equivalent; check Supplement Facts for the actual serving and extract amount.","teaser":"I’ve used this for about three years. I felt I noticed changes over time, while also taking other supplements.","use":"I’ve used lion’s mane for about three years. During that time, I felt my memory improved a little, noticed I wasn’t getting colds as easily, and felt my allergy symptoms improved. I was also taking other supplements, so I can’t say which changes came from lion’s mane.","pros":["These personal observations are why I keep taking it.","I think the price is good; current prices vary."],"know":"These observations do not establish that lion’s mane prevents colds, treats allergies, diabetes, or improves memory. Other supplements and factors may have contributed. Possible side effects include stomach discomfort, nausea and rash; consult a clinician about medicines and suitability.","take":"These are my own observations, and they’re why I keep taking it. Individual experiences vary.","url":"https://a.co/d/0bGLLJci","reviewPage":"lions-mane-review.html"},
   {
     id: 'tire-inflator', category: 'wheels', need: 'essentials', name: 'Portable tire inflator', kicker: 'READY WHEN YOU NEED IT', tag: 'About 6 months of use', image: 'tire-inflator.jpg',
     info: 'A portable air pump for compatible tires and inflatables. Check the included adapters and operating instructions for your needs.',
@@ -12,7 +12,7 @@ const products = [
     use: 'I use it for my car tires, footballs, and the wheels on my two-wheeler. I’ve used it for about six months.',
     pros: ['Small enough to carry in my backpack.', 'Useful for more than just my car tires.'],
     know: 'It can get pretty hot when I use it a lot. Follow the manufacturer’s instructions, including any recommended duty cycle and cool-down time.',
-    take: 'I keep carrying it because having a small inflator with me is convenient.', url: 'https://amzn.to/4xGLPDA', reviewPage: 'tire-inflator-review.html'
+    take: 'I keep carrying it because having a small inflator with me is convenient.', url: 'https://a.co/d/0bGLLJci', reviewPage: 'tire-inflator-review.html'
   },
   {
     id: 'seat-covers', category: 'wheels', need: 'comfort', name: 'Seat covers', kicker: 'A SIMPLE INTERIOR REFRESH', tag: 'Recently purchased', image: 'seat-covers.jpg', lowRes: true,
@@ -21,7 +21,7 @@ const products = [
     use: 'I recently replaced my old seat covers with this set.',
     pros: ['I find them comfortable.', 'I like the flexible fit, breathable material, and water resistance.'],
     know: 'My experience is with my own seats. Check compatibility with your vehicle before buying.',
-    take: 'Yes, I would buy them again.', url: 'https://amzn.to/46SUYx4'
+    take: 'Yes, I would buy them again.', url: 'https://a.co/d/0bGLLJci'
   },
   {
     id: 'febreze', category: 'wheels', need: 'comfort', name: 'Febreze Auto vent clips', kicker: 'KEEP THE CAR FEELING FRESH', tag: 'Used for years', image: 'febreze.jpg',
@@ -30,7 +30,7 @@ const products = [
     use: 'I’ve used these for years as part of my routine for keeping the car smelling fresh, especially during colder months.',
     pros: ['Easy to use and small enough to stay out of the way.', 'Lots of scent choices.', 'They work well for me at keeping the car smelling fresh.'],
     know: 'In hot summer weather, they don’t last as long for me. The liquid seems to evaporate faster in the heat.',
-    take: 'I keep buying them, especially when the weather is cooler. My rating: 4 out of 5.', url: 'https://amzn.to/3VeN26Z'
+    take: 'I keep buying them, especially when the weather is cooler. My rating: 4 out of 5.', url: 'https://a.co/d/0bGLLJci'
   },
   {
     id: 'little-trees', category: 'wheels', need: 'comfort', name: 'Little Trees Black Ice', kicker: 'MY WARM-WEATHER PICK', tag: 'A summer favorite', image: 'little-trees.webp',
@@ -39,7 +39,7 @@ const products = [
     use: 'I use these to keep my car smelling fresh, especially during the summer.',
     pros: ['Simple to use.', 'No liquid.', 'They last longer for me in hot weather.'],
     know: 'Scent preference and how long it lasts can vary. I like buying packs of six or more.',
-    take: 'I continue to use them, especially when the weather is hot.', url: 'https://amzn.to/4dLPg3X'
+    take: 'I continue to use them, especially when the weather is hot.', url: 'https://a.co/d/0bGLLJci'
   },
   {
     id: 'microfiber', category: 'wheels', need: 'care', name: 'Meguiar’s microfiber towels', kicker: 'KEEP IT CLEAN', tag: 'Part of my car-care routine', image: 'microfiber.jpg',
@@ -48,7 +48,7 @@ const products = [
     use: 'I use these for cleaning my car and its windows as part of my regular vehicle-care routine.',
     pros: ['They absorb water well.', 'They help me clean windows without leaving stains.', 'Practical for my regular cleaning routine.'],
     know: 'I keep separate towels for the interior and exterior. Follow the towel’s care instructions.',
-    take: 'Simple, useful towels that do the job I need. I keep using them.', url: 'https://amzn.to/4dTYvz1'
+    take: 'Simple, useful towels that do the job I need. I keep using them.', url: 'https://a.co/d/0bGLLJci'
   },
   {
     id: 'vrp', category: 'wheels', need: 'care', name: 'Chemical Guys VRP', kicker: 'TIRES & TRIM', tag: '5+ years of use', image: 'vrp.jpg', lowRes: true,
@@ -57,7 +57,7 @@ const products = [
     use: 'I use Chemical Guys VRP on my tires and plastic parts inside and outside my vehicle. I’ve used it for over five years.',
     pros: ['I like the creamy texture.', 'I like how it holds up on my tires.'],
     know: 'I recommend gloves for application. Check the label for surfaces it can be used on.',
-    take: 'It’s a product I continue to use in my own car-care routine.', url: 'https://amzn.to/3Twjpxc'
+    take: 'It’s a product I continue to use in my own car-care routine.', url: 'https://a.co/d/0bGLLJci'
   },
   {
     id: 'detailing-spray', category: 'wheels', need: 'care', name: 'Meguiar’s detailing spray', kicker: 'THE FINISHING TOUCH', tag: 'Part of my paint-care routine', image: 'detailing-spray.jpg', lowRes: true,
@@ -66,7 +66,7 @@ const products = [
     use: 'I use this as part of my paint-care routine because I like the shine and added protection it gives my vehicle’s finish.',
     pros: ['I like the shine on my car.', 'It fits into my own paint-care routine.'],
     know: 'Follow the product label and check the exact formula before using it on your vehicle’s finish.',
-    take: 'This is my experience with my own car. Choose what suits your vehicle and care routine.', url: 'https://amzn.to/4ryrZYQ'
+    take: 'This is my experience with my own car. Choose what suits your vehicle and care routine.', url: 'https://a.co/d/0bGLLJci'
   },
   {
     id: 'ashwagandha', category: 'wellness', need: 'routine', name: 'Ashwagandha', kicker: 'PART OF MY DAILY ROUTINE', tag: '5+ years · still using', image: 'ashwagandha.jpg', lowRes: true,
@@ -75,7 +75,7 @@ const products = [
     use: 'I include ashwagandha in my everyday routine. I’ve used it for more than five years and continue to use it.',
     pros: ['It’s a familiar part of my own routine.', 'I’ve continued to choose it over the years.'],
     know: 'My experience does not establish a health benefit or guarantee a result. Ask a doctor or pharmacist about suitability and interactions.',
-    take: 'I’m sharing something I personally use. What works for me may not work the same way for you.', url: 'https://amzn.to/4dYuPkk'
+    take: 'I’m sharing something I personally use. What works for me may not work the same way for you.', url: 'https://a.co/d/0bGLLJci'
   },
   {
     id: 'ginseng-ginkgo', category: 'wellness', need: 'routine', name: 'Panax Ginseng & Ginkgo', kicker: 'A FAMILIAR WELLNESS PICK', tag: '5+ years · still using', image: 'ginseng-ginkgo.jpg', lowRes: true,
@@ -84,7 +84,7 @@ const products = [
     use: 'I include this combination because it fits easily into my everyday wellness routine. I’ve used it for more than five years and continue to use it.',
     pros: ['It fits into my personal daily routine.', 'I’ve continued to use the combination over time.'],
     know: 'Personal use is not evidence of a health benefit. Check the label and ask a doctor or pharmacist about suitability and interactions.',
-    take: 'It’s one of my own picks, not a promise about what it will do for someone else.', url: 'https://amzn.to/4yVW4nJ'
+    take: 'It’s one of my own picks, not a promise about what it will do for someone else.', url: 'https://a.co/d/0bGLLJci'
   },
   {
     id: 'turmeric-ginger', category: 'wellness', need: 'routine', name: 'Turmeric & Ginger', kicker: 'AN EVERYDAY WELLNESS PICK', tag: '5+ years · still using', image: 'turmeric-ginger.jpg', lowRes: true,
@@ -93,7 +93,7 @@ const products = [
     use: 'I include turmeric and ginger in my everyday routine. I’ve used them for more than five years and continue to use them.',
     pros: ['A familiar combination in my own routine.', 'Something I have continued to use over the years.'],
     know: 'My experience does not guarantee results. Supplements may interact with medicines or health conditions; ask a doctor or pharmacist.',
-    take: 'We’re all different. Read the label and decide what makes sense for you with appropriate professional guidance.', url: 'https://amzn.to/4z4uchx'
+    take: 'We’re all different. Read the label and decide what makes sense for you with appropriate professional guidance.', url: 'https://a.co/d/0bGLLJci'
   }
 ];
 
@@ -121,8 +121,8 @@ function productCard(product) {
       ${p.reviewPage ? `<p><a href="${p.reviewPage}">Read J’s full review &amp; product information →</a></p>` : ''}<h4>How I use it</h4><p>${p.use}</p><h4>What I like</h4><ul>${product.pros.map(value=>`<li>${escapeText(value)}</li>`).join('')}</ul>
       <h4>What to know</h4><p>${p.know}</p><h4>My take</h4><p>${p.take}</p><p class="review-source">J’s own experience. Everyone is different; your experience may vary.</p>
     </div></details>
-    ${p.url ? `<a class="button primary shopping-button" href="${p.url}" target="_blank" rel="sponsored noopener noreferrer" aria-label="View ${p.name} on Amazon, opens in a new tab">View on Amazon ${externalIcon}</a>
-    <p class="paid-note">Paid link · Price & details on Amazon</p>` : `<p class="paid-note">The model J reviewed is currently unavailable on Amazon.</p>`}
+    ${p.url ? `<a class="button primary shopping-button" href="${p.url}" target="_blank" rel="sponsored noopener noreferrer" aria-label="Shop J’s Amazon storefront, opens in a new tab">Shop J’s Amazon Storefront ${externalIcon}</a>
+    <p class="paid-note">Paid link</p>` : `<p class="paid-note">The model J reviewed is currently unavailable on Amazon.</p>`}
     </div></article>`;
 }
 
