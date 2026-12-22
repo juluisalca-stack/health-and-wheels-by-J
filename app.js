@@ -2,7 +2,7 @@
 
 // Product photos, shopping URLs, and personal experiences retained from J's existing site.
 const products = [
-{"id":"noco-genius1","category":"wheels","need":"essentials","name":"NOCO GENIUS1 Battery Charger & Maintainer","kicker":"KEEP YOUR BATTERY READY","tag":"Personally owned by J","image":"https://m.media-amazon.com/images/I/81xccMDEjkL._AC_SL1500_.jpg","info":"A 1-amp smart battery charger and maintainer for compatible 6V and 12V batteries. Check NOCO’s manual for the correct battery chemistry, charging mode, and battery-size limits.","teaser":"I own one, and it keeps my batteries charged all year round.","use":"I use my NOCO GENIUS1 to keep my batteries charged throughout the year.","pros":["It keeps my batteries charged all year round.","I own one and have had a good experience with it."],"know":"This is a plug-in charger and maintainer, not a jump starter. Its 1-amp output is intended for slower charging and maintenance. Follow NOCO’s instructions and select the correct mode for your battery.","take":"It’s really good in my experience. I’m sharing how it works for me, not a guarantee for every battery.","url":"https://a.co/d/0bGLLJci"},
+{"id":"noco-genius1","category":"wheels","need":"essentials","name":"NOCO GENIUS1 Battery Charger & Maintainer","kicker":"KEEP YOUR BATTERY READY","tag":"Personally owned by J","image":"https://m.media-amazon.com/images/I/81xccMDEjkL._AC_SL1500_.jpg","info":"A 1-amp smart battery charger and maintainer for compatible 6V and 12V batteries. Check NOCO’s manual for the correct battery chemistry, charging mode, and battery-size limits.","teaser":"I own one, and it keeps my batteries charged all year round.","use":"I use my NOCO GENIUS1 to keep my batteries charged throughout the year.","pros":["It keeps my batteries charged all year round.","I own one and have had a good experience with it."],"know":"This is a plug-in charger and maintainer, not a jump starter. Its 1-amp output is intended for slower charging and maintenance. Follow NOCO’s instructions and select the correct mode for your battery.","take":"It’s really good in my experience. I’m sharing how it works for me, not a guarantee for every battery.","url":"https://link.amazon/B0gNMTLns"},
 {"id":"vitamin-b12","category":"wellness","need":"routine","name":"365 Vitamin B12","kicker":"PART OF MY MORNING ROUTINE","tag":"J’s morning routine","image":"vitamin-b12.jpg","info":"365 by Whole Foods Market. Vitamin B12 500 mcg lozenges, natural cherry flavor, vegan, 100 count. Check the full label for ingredients and directions.","teaser":"I usually take these in the morning with my first round of supplements. They work fine for me.","use":"I use these in the mornings, usually with my first dose of supplements.","pros":["They fit into my morning routine."],"know":"The bottle says 500 mcg, which is 0.5 mg. This is the product strength, not a recommended dose for everyone. Follow the label and ask a clinician about your needs.","take":"It works fine for me. My experience is personal and may differ from yours.","url":"https://a.co/d/0bGLLJci","reviewPage":"vitamin-b12-review.html"},
 {"id":"lions-mane","category":"wellness","need":"routine","name":"Horbäach Lion’s Mane","kicker":"PART OF MY WELLNESS ROUTINE","tag":"About 3 years of use","image":"lions-mane.jpg","info":"Lion’s mane mushroom extract supplement. 80 softgels; labeled non-GMO and gluten free. The front says 3000 mg equivalent; check Supplement Facts for the actual serving and extract amount.","teaser":"I’ve used this for about three years. I felt I noticed changes over time, while also taking other supplements.","use":"I’ve used lion’s mane for about three years. During that time, I felt my memory improved a little, noticed I wasn’t getting colds as easily, and felt my allergy symptoms improved. I was also taking other supplements, so I can’t say which changes came from lion’s mane.","pros":["These personal observations are why I keep taking it.","I think the price is good; current prices vary."],"know":"These observations do not establish that lion’s mane prevents colds, treats allergies, diabetes, or improves memory. Other supplements and factors may have contributed. Possible side effects include stomach discomfort, nausea and rash; consult a clinician about medicines and suitability.","take":"These are my own observations, and they’re why I keep taking it. Individual experiences vary.","url":"https://a.co/d/0bGLLJci","reviewPage":"lions-mane-review.html"},
   {
@@ -12,7 +12,7 @@ const products = [
     use: 'I use it for my car tires, footballs, and the wheels on my two-wheeler. I’ve used it for about six months.',
     pros: ['Small enough to carry in my backpack.', 'Useful for more than just my car tires.'],
     know: 'It can get pretty hot when I use it a lot. Follow the manufacturer’s instructions, including any recommended duty cycle and cool-down time.',
-    take: 'I keep carrying it because having a small inflator with me is convenient.', url: 'https://a.co/d/0bGLLJci', reviewPage: 'tire-inflator-review.html'
+    take: 'I keep carrying it because having a small inflator with me is convenient.', url: 'https://link.amazon/B0fCcxr9N', reviewPage: 'tire-inflator-review.html'
   },
   {
     id: 'seat-covers', category: 'wheels', need: 'comfort', name: 'Seat covers', kicker: 'A SIMPLE INTERIOR REFRESH', tag: 'Recently purchased', image: 'seat-covers.jpg', lowRes: true,
@@ -48,7 +48,7 @@ const products = [
     use: 'I use these for cleaning my car and its windows as part of my regular vehicle-care routine.',
     pros: ['They absorb water well.', 'They help me clean windows without leaving stains.', 'Practical for my regular cleaning routine.'],
     know: 'I keep separate towels for the interior and exterior. Follow the towel’s care instructions.',
-    take: 'Simple, useful towels that do the job I need. I keep using them.', url: 'https://a.co/d/0bGLLJci'
+    take: 'Simple, useful towels that do the job I need. I keep using them.', url: 'https://link.amazon/B01XXvP7Y'
   },
   {
     id: 'vrp', category: 'wheels', need: 'care', name: 'Chemical Guys VRP', kicker: 'TIRES & TRIM', tag: '5+ years of use', image: 'vrp.jpg', lowRes: true,
@@ -57,7 +57,7 @@ const products = [
     use: 'I use Chemical Guys VRP on my tires and plastic parts inside and outside my vehicle. I’ve used it for over five years.',
     pros: ['I like the creamy texture.', 'I like how it holds up on my tires.'],
     know: 'I recommend gloves for application. Check the label for surfaces it can be used on.',
-    take: 'It’s a product I continue to use in my own car-care routine.', url: 'https://a.co/d/0bGLLJci'
+    take: 'It’s a product I continue to use in my own car-care routine.', url: 'https://link.amazon/B03VRCGob'
   },
   {
     id: 'detailing-spray', category: 'wheels', need: 'care', name: 'Meguiar’s detailing spray', kicker: 'THE FINISHING TOUCH', tag: 'Part of my paint-care routine', image: 'detailing-spray.jpg', lowRes: true,
@@ -66,7 +66,7 @@ const products = [
     use: 'I use this as part of my paint-care routine because I like the shine and added protection it gives my vehicle’s finish.',
     pros: ['I like the shine on my car.', 'It fits into my own paint-care routine.'],
     know: 'Follow the product label and check the exact formula before using it on your vehicle’s finish.',
-    take: 'This is my experience with my own car. Choose what suits your vehicle and care routine.', url: 'https://a.co/d/0bGLLJci'
+    take: 'This is my experience with my own car. Choose what suits your vehicle and care routine.', url: 'https://link.amazon/B0bEWEIUh'
   },
   {
     id: 'ashwagandha', category: 'wellness', need: 'routine', name: 'Ashwagandha', kicker: 'PART OF MY DAILY ROUTINE', tag: '5+ years · still using', image: 'ashwagandha.jpg', lowRes: true,
