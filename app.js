@@ -196,3 +196,17 @@ if (categories[initialCategory]) requestAnimationFrame(() => document.getElement
 // Preserve every original deep link, including links arriving from search engines.
 function revealOriginalAnchor(){const id=decodeURIComponent(location.hash.slice(1));if(!id||id==='wellness'||id==='wheels')return;const target=document.getElementById(id);const archive=document.getElementById('original-content');if(target&&archive.contains(target)){archive.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));}}
 window.addEventListener('hashchange',revealOriginalAnchor);revealOriginalAnchor();
+
+// Direct-to-item links: index.html#noco-genius1 (or #product-noco-genius1) opens
+// the page scrolled straight to that product card, switching category if needed.
+function revealProductAnchor(){
+  const raw=decodeURIComponent(location.hash.slice(1));
+  if(!raw||categories[raw])return;
+  const slug=raw.startsWith('product-')?raw.slice(8):raw;
+  const product=products.find(p=>p.id===slug);
+  if(!product)return;
+  if(!raw.startsWith('product-')&&document.getElementById(raw))return; // static section owns this id
+  chooseCategory(product.category,{updateHash:false});
+  requestAnimationFrame(()=>{const card=document.getElementById('product-'+slug);if(card)card.scrollIntoView({block:'start'});});
+}
+window.addEventListener('hashchange',revealProductAnchor);revealProductAnchor();
