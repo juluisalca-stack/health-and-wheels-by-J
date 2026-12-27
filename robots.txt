@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juluisalca-stack.github.io/health-and-wheels-by-J/sitemap.xml
