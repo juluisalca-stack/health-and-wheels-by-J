@@ -30,7 +30,7 @@ const products = [
     use: 'I’ve used these for years as part of my routine for keeping the car smelling fresh, especially during colder months.',
     pros: ['Easy to use and small enough to stay out of the way.', 'Lots of scent choices.', 'They work well for me at keeping the car smelling fresh.'],
     know: 'In hot summer weather, they don’t last as long for me. The liquid seems to evaporate faster in the heat.',
-    take: 'I keep buying them, especially when the weather is cooler. My rating: 4 out of 5.', url: 'https://a.co/d/0bGLLJci'
+    take: 'I keep buying them, especially when the weather is cooler. My rating: 4 out of 5.', url: 'https://a.co/d/0bGLLJci', reviewPage: 'febreze-auto-vent-clips-review.html'
   },
   {
     id: 'little-trees', category: 'wheels', need: 'comfort', name: 'Little Trees Black Ice', kicker: 'MY WARM-WEATHER PICK', tag: 'A summer favorite', image: 'little-trees.webp',
